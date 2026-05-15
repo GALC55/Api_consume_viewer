@@ -31,6 +31,16 @@ struct PopoverView: View {
             Image(systemName: "gauge.with.dots.needle.50percent")
             Text("Claude Code Usage").font(.headline)
             Spacer()
+            if store.usingSnapshot {
+                Label("en vivo", systemImage: "checkmark.seal.fill")
+                    .font(.caption2)
+                    .labelStyle(.titleAndIcon)
+                    .foregroundStyle(.green)
+            } else {
+                Text("estimado")
+                    .font(.caption2)
+                    .foregroundStyle(.orange)
+            }
             Text(store.limits.tier.rawValue)
                 .font(.caption)
                 .padding(.horizontal, 6).padding(.vertical, 2)

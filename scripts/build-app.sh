@@ -29,6 +29,8 @@ mkdir -p "$APP_DIR/Contents/MacOS"
 mkdir -p "$APP_DIR/Contents/Resources"
 
 cp "$BIN" "$APP_DIR/Contents/MacOS/ClaudeUsageBar"
+cp "$ROOT/scripts/usage-statusline.sh" "$APP_DIR/Contents/Resources/usage-statusline.sh"
+chmod +x "$APP_DIR/Contents/Resources/usage-statusline.sh"
 
 cat > "$APP_DIR/Contents/Info.plist" <<'PLIST'
 <?xml version="1.0" encoding="UTF-8"?>

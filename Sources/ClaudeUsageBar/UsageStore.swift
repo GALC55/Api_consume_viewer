@@ -21,10 +21,15 @@ final class UsageStore: ObservableObject {
     @Published var weeklyResetsAt: Date = ResetSchedule.load().nextOccurrence()
     @Published var lastRefresh: Date?
     @Published var lastError: String?
+    @Published var snapshotAge: TimeInterval?
+    @Published var usingSnapshot: Bool = false
+    @Published var directBlockPct: Double = 0   // from snapshot (Anthropic-authoritative)
+    @Published var directWeeklyPct: Double = 0  // from snapshot
     @Published var limits: PlanLimits = PlanLimits.load()
     @Published var schedule: ResetSchedule = ResetSchedule.load()
 
     private var timer: AnyCancellable?
+    private var watcher: SnapshotWatcher?
 
     init() {
         if let d = UserDefaults.standard.object(forKey: "block.endsAtOverride") as? Date, d > Date() {
@@ -37,14 +42,23 @@ final class UsageStore: ObservableObject {
         timer = Timer.publish(every: 60, on: .main, in: .common)
             .autoconnect()
             .sink { [weak self] _ in Task { await self?.refresh() } }
+
+        // Instant updates whenever Claude Code rewrites the snapshot file.
+        let w = SnapshotWatcher { [weak self] in
+            Task { @MainActor in await self?.refresh() }
+        }
+        w.start()
+        watcher = w
     }
 
     var blockPct: Double {
+        if usingSnapshot { return min(directBlockPct / 100.0, 1.5) }
         guard limits.blockLimit > 0 else { return 0 }
         return min(blockCost / limits.blockLimit, 1.5)
     }
 
     var weeklyPct: Double {
+        if usingSnapshot { return min(directWeeklyPct / 100.0, 1.5) }
         guard limits.weeklyLimit > 0 else { return 0 }
         return min(weeklyCost / limits.weeklyLimit, 1.5)
     }
@@ -95,6 +109,22 @@ final class UsageStore: ObservableObject {
     }
 
     func refresh() async {
+        // 1) Prefer the authoritative snapshot Claude Code writes via our statusline.
+        if let snap = UsageSnapshot.load(), snap.isFresh {
+            usingSnapshot = true
+            snapshotAge = snap.age
+            directBlockPct = snap.fiveHourPct
+            directWeeklyPct = snap.sevenDayPct
+            blockEndsAt = snap.fiveHourResetsAt
+            weeklyResetsAt = snap.sevenDayResetsAt
+            lastError = nil
+            lastRefresh = Date()
+            Notifier.shared.evaluate(blockPct: blockPct, weeklyPct: weeklyPct)
+            return
+        }
+        usingSnapshot = false
+        snapshotAge = UsageSnapshot.load()?.age   // stale snapshot if any
+
         do {
             let blocks = try await CCUsageClient.shared.fetchBlocks()
             let active = blocks.blocks.first(where: { $0.isActive })

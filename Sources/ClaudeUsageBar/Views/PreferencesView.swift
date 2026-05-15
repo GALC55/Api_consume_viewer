@@ -19,6 +19,7 @@ struct PreferencesView: View {
     @State private var calibResetH: String = ""
     @State private var calibResetM: String = ""
     @State private var calibInfo: String?
+    @State private var integrationError: String?
 
     var body: some View {
         ScrollView {
@@ -29,6 +30,29 @@ struct PreferencesView: View {
                     ForEach(PlanTier.allCases) { t in Text(t.rawValue).tag(t) }
                 }
                 .pickerStyle(.segmented)
+
+                GroupBox("Integración con Claude Code") {
+                    VStack(alignment: .leading, spacing: 6) {
+                        if StatuslineInstaller.isInstalled {
+                            Label("Instalado. Datos en vivo desde Claude Code.", systemImage: "checkmark.seal.fill")
+                                .foregroundStyle(.green).font(.caption)
+                            Button("Desinstalar statusline") {
+                                do { try StatuslineInstaller.uninstall() } catch {
+                                    integrationError = error.localizedDescription
+                                }
+                            }
+                        } else {
+                            Text("Instala el statusline helper para que la app lea los % reales (igual a claude.ai) sin calibración.")
+                                .font(.caption).foregroundStyle(.secondary)
+                                .fixedSize(horizontal: false, vertical: true)
+                            Button("Instalar statusline") { installStatusline() }
+                        }
+                        if let e = integrationError {
+                            Text(e).font(.caption).foregroundStyle(.red)
+                        }
+                    }
+                    .padding(.vertical, 4)
+                }
 
                 GroupBox("Sistema") {
                     VStack(alignment: .leading, spacing: 6) {
@@ -171,6 +195,23 @@ struct PreferencesView: View {
         calibInfo = msgs.isEmpty ? "Introduce algún valor válido." : "Calibrado: " + msgs.joined(separator: ", ")
         blockOverride = store.limits.blockOverrideUSD.map { String(format: "%.2f", $0) } ?? blockOverride
         weeklyOverride = store.limits.weeklyOverrideUSD.map { String(format: "%.2f", $0) } ?? weeklyOverride
+    }
+
+    private func installStatusline() {
+        integrationError = nil
+        // The helper lives next to the app binary in Release builds.
+        let candidates: [URL] = [
+            Bundle.main.bundleURL.appendingPathComponent("Contents/Resources/usage-statusline.sh"),
+            Bundle.main.bundleURL.deletingLastPathComponent().appendingPathComponent("scripts/usage-statusline.sh"),
+            URL(fileURLWithPath: FileManager.default.currentDirectoryPath)
+                .appendingPathComponent("scripts/usage-statusline.sh"),
+        ]
+        guard let src = candidates.first(where: { FileManager.default.fileExists(atPath: $0.path) }) else {
+            integrationError = "No encuentro usage-statusline.sh. Reinstala la app."
+            return
+        }
+        do { try StatuslineInstaller.install(helperSource: src) }
+        catch { integrationError = error.localizedDescription }
     }
 
     private func save() {
