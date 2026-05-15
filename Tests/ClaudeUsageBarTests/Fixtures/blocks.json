@@ -1,0 +1,1379 @@
+{
+  "blocks": [
+    {
+      "id": "2026-04-14T20:00:00.000Z",
+      "startTime": "2026-04-14T20:00:00.000Z",
+      "endTime": "2026-04-15T01:00:00.000Z",
+      "actualEndTime": "2026-04-14T20:40:51.942Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 111,
+      "tokenCounts": {
+        "inputTokens": 117,
+        "outputTokens": 72721,
+        "cacheCreationInputTokens": 169627,
+        "cacheReadInputTokens": 6441076
+      },
+      "totalTokens": 6683541,
+      "costUSD": 3.65959005,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-04-15T01:40:51.942Z",
+      "startTime": "2026-04-15T01:40:51.942Z",
+      "endTime": "2026-04-15T18:50:48.163Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-04-15T18:00:00.000Z",
+      "startTime": "2026-04-15T18:00:00.000Z",
+      "endTime": "2026-04-15T23:00:00.000Z",
+      "actualEndTime": "2026-04-15T21:38:15.859Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 248,
+      "tokenCounts": {
+        "inputTokens": 1372,
+        "outputTokens": 126340,
+        "cacheCreationInputTokens": 318645,
+        "cacheReadInputTokens": 17887549
+      },
+      "totalTokens": 18333906,
+      "costUSD": 8.460399449999997,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-04-16T02:38:15.859Z",
+      "startTime": "2026-04-16T02:38:15.859Z",
+      "endTime": "2026-04-16T23:05:06.395Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-04-16T23:00:00.000Z",
+      "startTime": "2026-04-16T23:00:00.000Z",
+      "endTime": "2026-04-17T04:00:00.000Z",
+      "actualEndTime": "2026-04-17T03:59:40.668Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 82,
+      "tokenCounts": {
+        "inputTokens": 1361,
+        "outputTokens": 82268,
+        "cacheCreationInputTokens": 287004,
+        "cacheReadInputTokens": 5208256
+      },
+      "totalTokens": 5578889,
+      "costUSD": 3.8768448000000006,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-04-17T04:00:00.000Z",
+      "startTime": "2026-04-17T04:00:00.000Z",
+      "endTime": "2026-04-17T09:00:00.000Z",
+      "actualEndTime": "2026-04-17T05:17:39.716Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 214,
+      "tokenCounts": {
+        "inputTokens": 587,
+        "outputTokens": 85014,
+        "cacheCreationInputTokens": 325270,
+        "cacheReadInputTokens": 11190632
+      },
+      "totalTokens": 11601503,
+      "costUSD": 5.103640599999999,
+      "models": [
+        "claude-sonnet-4-6",
+        "claude-haiku-4-5-20251001"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-04-17T10:17:39.716Z",
+      "startTime": "2026-04-17T10:17:39.716Z",
+      "endTime": "2026-04-17T15:18:46.469Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-04-17T15:00:00.000Z",
+      "startTime": "2026-04-17T15:00:00.000Z",
+      "endTime": "2026-04-17T20:00:00.000Z",
+      "actualEndTime": "2026-04-17T19:58:28.631Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 274,
+      "tokenCounts": {
+        "inputTokens": 7015,
+        "outputTokens": 109127,
+        "cacheCreationInputTokens": 567597,
+        "cacheReadInputTokens": 13023393
+      },
+      "totalTokens": 13707132,
+      "costUSD": 5.157538850000002,
+      "models": [
+        "claude-haiku-4-5-20251001",
+        "claude-sonnet-4-6",
+        "claude-opus-4-7"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-04-18T00:58:28.631Z",
+      "startTime": "2026-04-18T00:58:28.631Z",
+      "endTime": "2026-04-18T03:10:40.746Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-04-18T03:00:00.000Z",
+      "startTime": "2026-04-18T03:00:00.000Z",
+      "endTime": "2026-04-18T08:00:00.000Z",
+      "actualEndTime": "2026-04-18T04:59:03.712Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 114,
+      "tokenCounts": {
+        "inputTokens": 225,
+        "outputTokens": 80406,
+        "cacheCreationInputTokens": 400477,
+        "cacheReadInputTokens": 5892130
+      },
+      "totalTokens": 6373238,
+      "costUSD": 6.4350459499999975,
+      "models": [
+        "claude-opus-4-7",
+        "claude-sonnet-4-6"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-04-18T09:59:03.712Z",
+      "startTime": "2026-04-18T09:59:03.712Z",
+      "endTime": "2026-04-19T03:05:46.287Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-04-19T03:00:00.000Z",
+      "startTime": "2026-04-19T03:00:00.000Z",
+      "endTime": "2026-04-19T08:00:00.000Z",
+      "actualEndTime": "2026-04-19T04:50:52.740Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 80,
+      "tokenCounts": {
+        "inputTokens": 164,
+        "outputTokens": 93349,
+        "cacheCreationInputTokens": 212229,
+        "cacheReadInputTokens": 5482245
+      },
+      "totalTokens": 5787987,
+      "costUSD": 4.55286965,
+      "models": [
+        "claude-opus-4-7",
+        "claude-sonnet-4-6"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-04-19T09:50:52.740Z",
+      "startTime": "2026-04-19T09:50:52.740Z",
+      "endTime": "2026-04-19T18:30:47.261Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-04-19T18:00:00.000Z",
+      "startTime": "2026-04-19T18:00:00.000Z",
+      "endTime": "2026-04-19T23:00:00.000Z",
+      "actualEndTime": "2026-04-19T20:31:22.720Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 144,
+      "tokenCounts": {
+        "inputTokens": 3639,
+        "outputTokens": 92109,
+        "cacheCreationInputTokens": 409109,
+        "cacheReadInputTokens": 11026755
+      },
+      "totalTokens": 11531612,
+      "costUSD": 6.2347372499999985,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-04-19T23:00:00.000Z",
+      "startTime": "2026-04-19T23:00:00.000Z",
+      "endTime": "2026-04-20T04:00:00.000Z",
+      "actualEndTime": "2026-04-20T00:56:13.755Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 135,
+      "tokenCounts": {
+        "inputTokens": 179,
+        "outputTokens": 73552,
+        "cacheCreationInputTokens": 240979,
+        "cacheReadInputTokens": 11431146
+      },
+      "totalTokens": 11745856,
+      "costUSD": 5.43683205,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-04-20T05:56:13.755Z",
+      "startTime": "2026-04-20T05:56:13.755Z",
+      "endTime": "2026-04-20T19:10:21.064Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-04-20T19:00:00.000Z",
+      "startTime": "2026-04-20T19:00:00.000Z",
+      "endTime": "2026-04-21T00:00:00.000Z",
+      "actualEndTime": "2026-04-20T21:38:46.985Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 131,
+      "tokenCounts": {
+        "inputTokens": 165,
+        "outputTokens": 46783,
+        "cacheCreationInputTokens": 207151,
+        "cacheReadInputTokens": 4296982
+      },
+      "totalTokens": 4551081,
+      "costUSD": 2.768150850000001,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-04-21T02:38:46.985Z",
+      "startTime": "2026-04-21T02:38:46.985Z",
+      "endTime": "2026-04-21T19:04:39.261Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-04-21T19:00:00.000Z",
+      "startTime": "2026-04-21T19:00:00.000Z",
+      "endTime": "2026-04-22T00:00:00.000Z",
+      "actualEndTime": "2026-04-21T22:26:41.608Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 160,
+      "tokenCounts": {
+        "inputTokens": 199,
+        "outputTokens": 94916,
+        "cacheCreationInputTokens": 282963,
+        "cacheReadInputTokens": 12241403
+      },
+      "totalTokens": 12619481,
+      "costUSD": 6.157869150000003,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-04-22T03:26:41.608Z",
+      "startTime": "2026-04-22T03:26:41.608Z",
+      "endTime": "2026-04-22T17:39:02.388Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-04-22T17:00:00.000Z",
+      "startTime": "2026-04-22T17:00:00.000Z",
+      "endTime": "2026-04-22T22:00:00.000Z",
+      "actualEndTime": "2026-04-22T17:46:06.857Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 15,
+      "tokenCounts": {
+        "inputTokens": 21,
+        "outputTokens": 14193,
+        "cacheCreationInputTokens": 31817,
+        "cacheReadInputTokens": 459920
+      },
+      "totalTokens": 505951,
+      "costUSD": 0.47024775,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-04-22T22:00:00.000Z",
+      "startTime": "2026-04-22T22:00:00.000Z",
+      "endTime": "2026-04-23T03:00:00.000Z",
+      "actualEndTime": "2026-04-22T22:36:39.651Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 75,
+      "tokenCounts": {
+        "inputTokens": 81,
+        "outputTokens": 33845,
+        "cacheCreationInputTokens": 84417,
+        "cacheReadInputTokens": 4004385
+      },
+      "totalTokens": 4122728,
+      "costUSD": 2.02579725,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-04-23T03:36:39.651Z",
+      "startTime": "2026-04-23T03:36:39.651Z",
+      "endTime": "2026-04-23T18:13:25.072Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-04-23T18:00:00.000Z",
+      "startTime": "2026-04-23T18:00:00.000Z",
+      "endTime": "2026-04-23T23:00:00.000Z",
+      "actualEndTime": "2026-04-23T20:21:15.481Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 133,
+      "tokenCounts": {
+        "inputTokens": 335,
+        "outputTokens": 41926,
+        "cacheCreationInputTokens": 238496,
+        "cacheReadInputTokens": 4738759
+      },
+      "totalTokens": 5019516,
+      "costUSD": 2.2790150000000007,
+      "models": [
+        "claude-sonnet-4-6",
+        "claude-haiku-4-5-20251001"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-04-24T01:21:15.481Z",
+      "startTime": "2026-04-24T01:21:15.481Z",
+      "endTime": "2026-04-24T19:06:41.608Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-04-24T19:00:00.000Z",
+      "startTime": "2026-04-24T19:00:00.000Z",
+      "endTime": "2026-04-25T00:00:00.000Z",
+      "actualEndTime": "2026-04-24T23:04:20.906Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 101,
+      "tokenCounts": {
+        "inputTokens": 133,
+        "outputTokens": 53012,
+        "cacheCreationInputTokens": 284157,
+        "cacheReadInputTokens": 11673215
+      },
+      "totalTokens": 12010517,
+      "costUSD": 5.363132250000001,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-04-25T04:04:20.906Z",
+      "startTime": "2026-04-25T04:04:20.906Z",
+      "endTime": "2026-04-27T17:40:49.015Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-04-27T17:00:00.000Z",
+      "startTime": "2026-04-27T17:00:00.000Z",
+      "endTime": "2026-04-27T22:00:00.000Z",
+      "actualEndTime": "2026-04-27T20:48:30.453Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 89,
+      "tokenCounts": {
+        "inputTokens": 27745,
+        "outputTokens": 77949,
+        "cacheCreationInputTokens": 300136,
+        "cacheReadInputTokens": 5781983
+      },
+      "totalTokens": 6187813,
+      "costUSD": 4.112574899999998,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-04-27T22:00:00.000Z",
+      "startTime": "2026-04-27T22:00:00.000Z",
+      "endTime": "2026-04-28T03:00:00.000Z",
+      "actualEndTime": "2026-04-27T23:01:11.159Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 61,
+      "tokenCounts": {
+        "inputTokens": 70,
+        "outputTokens": 30895,
+        "cacheCreationInputTokens": 97970,
+        "cacheReadInputTokens": 3728963
+      },
+      "totalTokens": 3857898,
+      "costUSD": 1.9497113999999998,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-04-28T04:01:11.159Z",
+      "startTime": "2026-04-28T04:01:11.159Z",
+      "endTime": "2026-04-28T17:29:20.460Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-04-28T17:00:00.000Z",
+      "startTime": "2026-04-28T17:00:00.000Z",
+      "endTime": "2026-04-28T22:00:00.000Z",
+      "actualEndTime": "2026-04-28T20:00:50.376Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 36,
+      "tokenCounts": {
+        "inputTokens": 46,
+        "outputTokens": 16876,
+        "cacheCreationInputTokens": 92191,
+        "cacheReadInputTokens": 1269055
+      },
+      "totalTokens": 1378168,
+      "costUSD": 0.97971075,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-04-29T01:00:50.376Z",
+      "startTime": "2026-04-29T01:00:50.376Z",
+      "endTime": "2026-04-29T19:33:28.793Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-04-29T19:00:00.000Z",
+      "startTime": "2026-04-29T19:00:00.000Z",
+      "endTime": "2026-04-30T00:00:00.000Z",
+      "actualEndTime": "2026-04-29T22:07:52.446Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 172,
+      "tokenCounts": {
+        "inputTokens": 451,
+        "outputTokens": 95564,
+        "cacheCreationInputTokens": 285810,
+        "cacheReadInputTokens": 10047216
+      },
+      "totalTokens": 10429041,
+      "costUSD": 5.520765300000002,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-04-30T03:07:52.446Z",
+      "startTime": "2026-04-30T03:07:52.446Z",
+      "endTime": "2026-04-30T20:40:51.197Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-04-30T20:00:00.000Z",
+      "startTime": "2026-04-30T20:00:00.000Z",
+      "endTime": "2026-05-01T01:00:00.000Z",
+      "actualEndTime": "2026-04-30T22:35:03.769Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 190,
+      "tokenCounts": {
+        "inputTokens": 283,
+        "outputTokens": 114363,
+        "cacheCreationInputTokens": 267996,
+        "cacheReadInputTokens": 13702297
+      },
+      "totalTokens": 14084939,
+      "costUSD": 6.645261900000001,
+      "models": [
+        "claude-sonnet-4-6",
+        "claude-haiku-4-5-20251001"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-05-01T03:35:03.769Z",
+      "startTime": "2026-05-01T03:35:03.769Z",
+      "endTime": "2026-05-04T18:28:39.890Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-05-04T18:00:00.000Z",
+      "startTime": "2026-05-04T18:00:00.000Z",
+      "endTime": "2026-05-04T23:00:00.000Z",
+      "actualEndTime": "2026-05-04T21:23:54.484Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 70,
+      "tokenCounts": {
+        "inputTokens": 74,
+        "outputTokens": 25548,
+        "cacheCreationInputTokens": 161645,
+        "cacheReadInputTokens": 5071262
+      },
+      "totalTokens": 5258529,
+      "costUSD": 2.5109893500000005,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-05-05T02:23:54.484Z",
+      "startTime": "2026-05-05T02:23:54.484Z",
+      "endTime": "2026-05-05T15:23:54.296Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-05-05T15:00:00.000Z",
+      "startTime": "2026-05-05T15:00:00.000Z",
+      "endTime": "2026-05-05T20:00:00.000Z",
+      "actualEndTime": "2026-05-05T19:59:53.219Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 78,
+      "tokenCounts": {
+        "inputTokens": 3143,
+        "outputTokens": 35923,
+        "cacheCreationInputTokens": 380349,
+        "cacheReadInputTokens": 4330991
+      },
+      "totalTokens": 4750406,
+      "costUSD": 3.9058227499999987,
+      "models": [
+        "claude-sonnet-4-6",
+        "claude-opus-4-7",
+        "claude-haiku-4-5-20251001"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-05-05T20:00:00.000Z",
+      "startTime": "2026-05-05T20:00:00.000Z",
+      "endTime": "2026-05-06T01:00:00.000Z",
+      "actualEndTime": "2026-05-05T21:54:56.216Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 56,
+      "tokenCounts": {
+        "inputTokens": 71,
+        "outputTokens": 33231,
+        "cacheCreationInputTokens": 195485,
+        "cacheReadInputTokens": 7190227
+      },
+      "totalTokens": 7419014,
+      "costUSD": 5.64802475,
+      "models": [
+        "claude-opus-4-7"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-05-06T02:54:56.216Z",
+      "startTime": "2026-05-06T02:54:56.216Z",
+      "endTime": "2026-05-06T21:35:19.186Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-05-06T21:00:00.000Z",
+      "startTime": "2026-05-06T21:00:00.000Z",
+      "endTime": "2026-05-07T02:00:00.000Z",
+      "actualEndTime": "2026-05-06T22:42:38.800Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 105,
+      "tokenCounts": {
+        "inputTokens": 1149,
+        "outputTokens": 72852,
+        "cacheCreationInputTokens": 265146,
+        "cacheReadInputTokens": 10301269
+      },
+      "totalTokens": 10640416,
+      "costUSD": 8.072432399999999,
+      "models": [
+        "claude-opus-4-7",
+        "claude-haiku-4-5-20251001"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-05-07T03:42:38.800Z",
+      "startTime": "2026-05-07T03:42:38.800Z",
+      "endTime": "2026-05-07T18:25:45.389Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-05-07T18:00:00.000Z",
+      "startTime": "2026-05-07T18:00:00.000Z",
+      "endTime": "2026-05-07T23:00:00.000Z",
+      "actualEndTime": "2026-05-07T20:52:33.215Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 154,
+      "tokenCounts": {
+        "inputTokens": 248,
+        "outputTokens": 120780,
+        "cacheCreationInputTokens": 406947,
+        "cacheReadInputTokens": 9767634
+      },
+      "totalTokens": 10295609,
+      "costUSD": 9.635323549999995,
+      "models": [
+        "claude-opus-4-7",
+        "claude-haiku-4-5-20251001"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-05-08T01:52:33.215Z",
+      "startTime": "2026-05-08T01:52:33.215Z",
+      "endTime": "2026-05-08T18:13:14.135Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-05-08T18:00:00.000Z",
+      "startTime": "2026-05-08T18:00:00.000Z",
+      "endTime": "2026-05-08T23:00:00.000Z",
+      "actualEndTime": "2026-05-08T22:12:05.629Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 121,
+      "tokenCounts": {
+        "inputTokens": 241,
+        "outputTokens": 64875,
+        "cacheCreationInputTokens": 354870,
+        "cacheReadInputTokens": 6378444
+      },
+      "totalTokens": 6798430,
+      "costUSD": 7.030239500000001,
+      "models": [
+        "claude-opus-4-7"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-05-09T02:00:00.000Z",
+      "startTime": "2026-05-09T02:00:00.000Z",
+      "endTime": "2026-05-09T07:00:00.000Z",
+      "actualEndTime": "2026-05-09T04:10:34.831Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 135,
+      "tokenCounts": {
+        "inputTokens": 359,
+        "outputTokens": 173241,
+        "cacheCreationInputTokens": 601320,
+        "cacheReadInputTokens": 13045817
+      },
+      "totalTokens": 13820737,
+      "costUSD": 14.613978500000005,
+      "models": [
+        "claude-opus-4-7"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-05-09T09:10:34.831Z",
+      "startTime": "2026-05-09T09:10:34.831Z",
+      "endTime": "2026-05-10T04:07:04.844Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-05-10T04:00:00.000Z",
+      "startTime": "2026-05-10T04:00:00.000Z",
+      "endTime": "2026-05-10T09:00:00.000Z",
+      "actualEndTime": "2026-05-10T06:43:16.412Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 334,
+      "tokenCounts": {
+        "inputTokens": 2376,
+        "outputTokens": 115713,
+        "cacheCreationInputTokens": 515674,
+        "cacheReadInputTokens": 17184531
+      },
+      "totalTokens": 17818294,
+      "costUSD": 13.798408200000003,
+      "models": [
+        "claude-opus-4-7",
+        "claude-haiku-4-5-20251001"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-05-10T11:43:16.412Z",
+      "startTime": "2026-05-10T11:43:16.412Z",
+      "endTime": "2026-05-10T15:16:48.618Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-05-10T15:00:00.000Z",
+      "startTime": "2026-05-10T15:00:00.000Z",
+      "endTime": "2026-05-10T20:00:00.000Z",
+      "actualEndTime": "2026-05-10T16:27:45.455Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 129,
+      "tokenCounts": {
+        "inputTokens": 179,
+        "outputTokens": 58687,
+        "cacheCreationInputTokens": 146829,
+        "cacheReadInputTokens": 8563898
+      },
+      "totalTokens": 8769593,
+      "costUSD": 6.66770025,
+      "models": [
+        "claude-opus-4-7"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-05-10T21:27:45.455Z",
+      "startTime": "2026-05-10T21:27:45.455Z",
+      "endTime": "2026-05-12T00:01:54.040Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-05-12T00:00:00.000Z",
+      "startTime": "2026-05-12T00:00:00.000Z",
+      "endTime": "2026-05-12T05:00:00.000Z",
+      "actualEndTime": "2026-05-12T02:59:22.182Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 214,
+      "tokenCounts": {
+        "inputTokens": 310,
+        "outputTokens": 195899,
+        "cacheCreationInputTokens": 469063,
+        "cacheReadInputTokens": 15148528
+      },
+      "totalTokens": 15813800,
+      "costUSD": 15.40493275,
+      "models": [
+        "claude-opus-4-7"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-05-12T05:00:00.000Z",
+      "startTime": "2026-05-12T05:00:00.000Z",
+      "endTime": "2026-05-12T10:00:00.000Z",
+      "actualEndTime": "2026-05-12T05:00:48.730Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 2,
+      "tokenCounts": {
+        "inputTokens": 7,
+        "outputTokens": 1011,
+        "cacheCreationInputTokens": 95026,
+        "cacheReadInputTokens": 128018
+      },
+      "totalTokens": 224062,
+      "costUSD": 0.6832315000000001,
+      "models": [
+        "claude-opus-4-7"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-05-12T10:00:48.730Z",
+      "startTime": "2026-05-12T10:00:48.730Z",
+      "endTime": "2026-05-12T17:32:25.445Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-05-12T17:00:00.000Z",
+      "startTime": "2026-05-12T17:00:00.000Z",
+      "endTime": "2026-05-12T22:00:00.000Z",
+      "actualEndTime": "2026-05-12T21:53:31.226Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 205,
+      "tokenCounts": {
+        "inputTokens": 572,
+        "outputTokens": 57964,
+        "cacheCreationInputTokens": 314827,
+        "cacheReadInputTokens": 6763502
+      },
+      "totalTokens": 7136865,
+      "costUSD": 4.080827850000002,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-05-12T22:00:00.000Z",
+      "startTime": "2026-05-12T22:00:00.000Z",
+      "endTime": "2026-05-13T03:00:00.000Z",
+      "actualEndTime": "2026-05-12T22:47:50.972Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 52,
+      "tokenCounts": {
+        "inputTokens": 23517,
+        "outputTokens": 26429,
+        "cacheCreationInputTokens": 121953,
+        "cacheReadInputTokens": 3336323
+      },
+      "totalTokens": 3508222,
+      "costUSD": 1.9252066499999998,
+      "models": [
+        "claude-sonnet-4-6"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-05-13T03:00:00.000Z",
+      "startTime": "2026-05-13T03:00:00.000Z",
+      "endTime": "2026-05-13T08:00:00.000Z",
+      "actualEndTime": "2026-05-13T04:56:05.197Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 85,
+      "tokenCounts": {
+        "inputTokens": 1183,
+        "outputTokens": 32778,
+        "cacheCreationInputTokens": 103215,
+        "cacheReadInputTokens": 2844510
+      },
+      "totalTokens": 2981686,
+      "costUSD": 1.9145701500000007,
+      "models": [
+        "claude-sonnet-4-6",
+        "claude-opus-4-7"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-05-13T09:56:05.197Z",
+      "startTime": "2026-05-13T09:56:05.197Z",
+      "endTime": "2026-05-13T20:40:29.743Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-05-13T20:00:00.000Z",
+      "startTime": "2026-05-13T20:00:00.000Z",
+      "endTime": "2026-05-14T01:00:00.000Z",
+      "actualEndTime": "2026-05-13T20:43:13.007Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 28,
+      "tokenCounts": {
+        "inputTokens": 319,
+        "outputTokens": 10600,
+        "cacheCreationInputTokens": 32444,
+        "cacheReadInputTokens": 1107993
+      },
+      "totalTokens": 1151356,
+      "costUSD": 1.0233665,
+      "models": [
+        "claude-opus-4-7"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-05-14T01:43:13.007Z",
+      "startTime": "2026-05-14T01:43:13.007Z",
+      "endTime": "2026-05-14T16:04:14.005Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-05-14T16:00:00.000Z",
+      "startTime": "2026-05-14T16:00:00.000Z",
+      "endTime": "2026-05-14T21:00:00.000Z",
+      "actualEndTime": "2026-05-14T20:50:09.725Z",
+      "isActive": false,
+      "isGap": false,
+      "entries": 119,
+      "tokenCounts": {
+        "inputTokens": 199,
+        "outputTokens": 60855,
+        "cacheCreationInputTokens": 265036,
+        "cacheReadInputTokens": 7766121
+      },
+      "totalTokens": 8092211,
+      "costUSD": 7.061905499999998,
+      "models": [
+        "claude-opus-4-7"
+      ],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "gap-2026-05-15T01:50:09.725Z",
+      "startTime": "2026-05-15T01:50:09.725Z",
+      "endTime": "2026-05-15T03:31:44.132Z",
+      "actualEndTime": null,
+      "isActive": false,
+      "isGap": true,
+      "entries": 0,
+      "tokenCounts": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0
+      },
+      "totalTokens": 0,
+      "costUSD": 0,
+      "models": [],
+      "burnRate": null,
+      "projection": null
+    },
+    {
+      "id": "2026-05-15T03:00:00.000Z",
+      "startTime": "2026-05-15T03:00:00.000Z",
+      "endTime": "2026-05-15T08:00:00.000Z",
+      "actualEndTime": "2026-05-15T03:37:54.138Z",
+      "isActive": true,
+      "isGap": false,
+      "entries": 20,
+      "tokenCounts": {
+        "inputTokens": 30,
+        "outputTokens": 16365,
+        "cacheCreationInputTokens": 56346,
+        "cacheReadInputTokens": 715529
+      },
+      "totalTokens": 788270,
+      "costUSD": 1.119202,
+      "models": [
+        "claude-opus-4-7"
+      ],
+      "burnRate": {
+        "tokensPerMinute": 127825.49472170722,
+        "tokensPerMinuteForIndicator": 2658.605536126441,
+        "costPerHour": 10.889356388815317
+      },
+      "projection": {
+        "totalTokens": 34277606,
+        "totalCost": 48.67,
+        "remainingMinutes": 262
+      }
+    }
+  ]
+}
